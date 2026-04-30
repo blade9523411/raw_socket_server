@@ -1,5 +1,5 @@
 CC      = gcc
-CFLAGS  = -std=c11 -Wall -Wextra -pedantic -O2 -g
+CFLAGS  = -std=c11 -Wall -Wextra -pedantic -O2 -g -D_POSIX_C_SOURCE=200809L
 SRCS    = src/main.c src/server.c
 TARGET  = tcp_server
 PORT   ?= 8080
