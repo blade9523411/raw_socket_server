@@ -1,0 +1,6 @@
+tcp_server
+*.o
+perf.data
+perf.data.old
+__pycache__/
+.DS_Store
