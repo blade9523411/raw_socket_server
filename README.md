@@ -104,17 +104,15 @@ echo -n "PING" | nc 127.0.0.1 8080
 
 ## Benchmark results
 
-Fill in after running the stress test locally:
-
 | Metric | Baseline | Optimized |
 |---|---:|---:|
-| Avg RTT | TBD | TBD |
-| Median RTT | TBD | TBD |
-| p95 RTT | TBD | TBD |
-| p99 RTT | TBD | TBD |
-| Throughput | TBD | TBD |
-| Failed requests | TBD | TBD |
-| Total syscalls | TBD | TBD |
+| Avg RTT | 14.305 ms | TBD |
+| Median RTT | 13.151 ms | TBD |
+| p95 RTT | 27.076 ms | TBD |
+| p99 RTT | 36.312 ms | TBD |
+| Throughput | 6814.8 req/s | TBD |
+| Failed requests | 0 | TBD |
+| Total syscalls | 101,817 | TBD |
 
 ## Limitations
 
